@@ -1,0 +1,5 @@
+{
+  "name": "SICP - Sistema Integrado de Cuidados Paliativos",
+  "description": "Sistema de controlo de fluxo de doentes para serviços de cuidados paliativos com gestão clínica, administrativa e protocolo de luto automatizado.",
+  "requestFramePermissions": []
+}
